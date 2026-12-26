@@ -9,10 +9,25 @@
 
 ## Des super tirs complètement fous
 
-| | |
-|---|---|
-| ![Super tir du Gorille, un canon à bananes](images/supertir1.jpg) | ![Super tir de la Renarde, un dragon de foudre](images/supertir2.jpg) |
-| ![Un super tir en plein match](images/match.jpg) | ![Double but](images/but.jpg) |
+<table>
+<tr>
+<td rowspan="2" width="38%"><a href="play-of-the-game.mp4"><img src="images/play-of-the-game.webp" width="100%" alt="Vidéo du jeu : le double but du Taureau, en Play of the Game"></a></td>
+<td><img src="images/feu.jpg" width="100%" alt="Un oiseau de feu traverse le stade de nuit"></td>
+</tr>
+<tr>
+<td><img src="images/bananes.jpg" width="100%" alt="Une avalanche de bananes sur la plage"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="33%"><img src="images/foudre.jpg" width="100%" alt="Un dragon de foudre fonce vers le but"></td>
+<td width="33%"><img src="images/glace.jpg" width="100%" alt="Des pics de glace dans le stade du volcan"></td>
+<td width="33%"><img src="images/fete.jpg" width="100%" alt="Un tir arc-en-ciel sur la Lune"></td>
+</tr>
+</table>
+
+À la fin du match, le jeu te fait une vidéo de la plus belle action, prête à partager. [Voir la vidéo avec le son](play-of-the-game.mp4)
 
 ## Neuf animaux, chacun son caractère
 
